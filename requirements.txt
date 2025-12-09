@@ -1,0 +1,13 @@
+# Install with:
+# pip install -r requirements.txt
+
+torch
+torchvision
+ultralytics
+numpy
+matplotlib
+opencv-python
+pycocotools
+tqdm
+pandas
+tabulate

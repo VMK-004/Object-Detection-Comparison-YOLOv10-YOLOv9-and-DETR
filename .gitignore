@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model weights (too large for Git)
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.weights
+
+# Data files (too large)
+data/coco_subset/images/
+temp_coco_download/
+*.zip
+
+# Outputs (generated files)
+outputs/
+*.jpg
+*.png
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
